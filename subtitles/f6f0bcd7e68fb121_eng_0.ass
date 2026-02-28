@@ -1,0 +1,149 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:08.22,0:00:10.22,Default,,0,0,0,,{\i1}[theme music playing]{\i0}
+Dialogue: 0,0:00:33.97,0:00:35.89,Default,,0,0,0,,{\i1}[dramatic music playing]{\i0}
+Dialogue: 0,0:01:13.18,0:01:15.31,Default,,0,0,0,,{\i1}[coughing]{\i0}
+Dialogue: 0,0:01:19.72,0:01:21.72,Default,,0,0,0,,{\i1}[indistinct chattering]{\i0}
+Dialogue: 0,0:01:28.64,0:01:32.93,Default,,0,0,0,,{\i1}Hey, Snow, it's-- it's good to see you.{\i0}
+Dialogue: 0,0:01:33.01,0:01:34.39,Default,,0,0,0,,{\i1}Did they come in?{\i0}
+Dialogue: 0,0:01:34.47,0:01:38.97,Default,,0,0,0,,{\i1}Oh, uh, it's getting harder and harder{\i0}\N{\i1}to bring the real stuff in from Earth.{\i0}
+Dialogue: 0,0:01:39.47,0:01:41.26,Default,,0,0,0,,{\i1}It's getting expensive.{\i0}
+Dialogue: 0,0:01:41.76,0:01:45.51,Default,,0,0,0,,{\i1}Maybe I could interest you{\i0}\N{\i1}in some synthetic analogs.{\i0}
+Dialogue: 0,0:01:45.60,0:01:48.27,Default,,0,0,0,,{\i1}[Snow] Maybe you should{\i0}\N{\i1}shut the fuck up and give me my stuff.{\i0}
+Dialogue: 0,0:01:57.10,0:01:59.77,Default,,0,0,0,,{\i1}Order another two kilos.{\i0}\N{\i1}I'll be back in a month.{\i0}
+Dialogue: 0,0:02:09.18,0:02:11.01,Default,,0,0,0,,{\i1}[indistinct chattering]{\i0}
+Dialogue: 0,0:02:14.64,0:02:15.89,Default,,0,0,0,,{\i1}[Snow] Thanks.{\i0}
+Dialogue: 0,0:02:25.14,0:02:27.06,Default,,0,0,0,,{\i1}You're Snow, the albino.{\i0}
+Dialogue: 0,0:02:28.31,0:02:31.60,Default,,0,0,0,,{\i1}-No, I'm not.{\i0}\N{\i1}-Now, don't fuck with me.{\i0}
+Dialogue: 0,0:02:31.68,0:02:33.26,Default,,0,0,0,,{\i1}I'm not fucking with you.{\i0}
+Dialogue: 0,0:02:34.64,0:02:37.27,Default,,0,0,0,,{\i1}My name is Jelda Conley.{\i0}\N{\i1}They call me Whitey.{\i0}
+Dialogue: 0,0:02:38.14,0:02:39.56,Default,,0,0,0,,{\i1}Bounty hunters, right?{\i0}
+Dialogue: 0,0:02:40.93,0:02:43.31,Default,,0,0,0,,{\i1}What's he done, this... Snow guy?{\i0}
+Dialogue: 0,0:02:43.39,0:02:46.81,Default,,0,0,0,,{\i1}No, it's not me wants him.{\i0}\N{\i1}It's the merchant, Baris.{\i0}
+Dialogue: 0,0:02:47.39,0:02:49.81,Default,,0,0,0,,{\i1}There's a big reward for his balls.{\i0}
+Dialogue: 0,0:02:50.68,0:02:53.60,Default,,0,0,0,,{\i1}Balls? As in, testicles?{\i0}
+Dialogue: 0,0:02:55.43,0:02:56.43,Default,,0,0,0,,{\i1}[chuckles]{\i0}
+Dialogue: 0,0:02:56.51,0:02:59.84,Default,,0,0,0,,{\i1}-Now, why the hell would Baris want those?{\i0}\N{\i1}-My job ends at the taking.{\i0}
+Dialogue: 0,0:03:01.72,0:03:05.10,Default,,0,0,0,,{\i1}Now, whether you're him or not...{\i0}
+Dialogue: 0,0:03:05.68,0:03:07.01,Default,,0,0,0,,{\i1}I challenge you.{\i0}
+Dialogue: 0,0:03:08.47,0:03:09.30,Default,,0,0,0,,{\i1}Listen...{\i0}
+Dialogue: 0,0:03:10.72,0:03:14.30,Default,,0,0,0,,{\i1}I've never killed anyone who didn't try{\i0}\N{\i1}to kill me first, so just move on.{\i0}
+Dialogue: 0,0:03:14.39,0:03:17.27,Default,,0,0,0,,{\i1}I said I challenge you!{\i0}
+Dialogue: 0,0:03:17.35,0:03:19.31,Default,,0,0,0,,{\i1}Everyone here heard it!{\i0}
+Dialogue: 0,0:03:21.43,0:03:23.47,Default,,0,0,0,,{\i1}That puts me within my rights.{\i0}
+Dialogue: 0,0:03:24.31,0:03:26.98,Default,,0,0,0,,{\i1}So stand up.{\i0}
+Dialogue: 0,0:03:48.01,0:03:49.39,Default,,0,0,0,,{\i1}-[slice]{\i0}\N{\i1}-[grunts]{\i0}
+Dialogue: 0,0:03:53.89,0:03:55.52,Default,,0,0,0,,{\i1}I mean you no harm.{\i0}
+Dialogue: 0,0:03:56.22,0:03:57.55,Default,,0,0,0,,{\i1}Unless harm is meant.{\i0}
+Dialogue: 0,0:03:59.93,0:04:01.06,Default,,0,0,0,,{\i1}Best I get gone.{\i0}
+Dialogue: 0,0:04:04.14,0:04:05.68,Default,,0,0,0,,{\i1}Well, thanks for the help.{\i0}
+Dialogue: 0,0:04:07.51,0:04:08.51,Default,,0,0,0,,{\i1}Oh.{\i0}
+Dialogue: 0,0:04:18.47,0:04:20.60,Default,,0,0,0,,{\i1}Found him. Get the team together.{\i0}
+Dialogue: 0,0:04:22.01,0:04:23.22,Default,,0,0,0,,{\i1}[growling]{\i0}
+Dialogue: 0,0:04:32.18,0:04:34.06,Default,,0,0,0,,{\i1}[footsteps approaching]{\i0}
+Dialogue: 0,0:04:34.14,0:04:35.27,Default,,0,0,0,,{\i1}Shit.{\i0}
+Dialogue: 0,0:05:01.56,0:05:02.39,Default,,0,0,0,,{\i1}Sorry.{\i0}
+Dialogue: 0,0:05:02.89,0:05:05.43,Default,,0,0,0,,{\i1}-Not used to company.{\i0}\N{\i1}-That's okay. I'm not hungry.{\i0}
+Dialogue: 0,0:05:07.47,0:05:09.01,Default,,0,0,0,,{\i1}But I wanna travel with you.{\i0}
+Dialogue: 0,0:05:11.01,0:05:12.30,Default,,0,0,0,,{\i1}My name is Hirald.{\i0}
+Dialogue: 0,0:05:13.89,0:05:16.52,Default,,0,0,0,,{\i1}I'm crossing the Thiran plain.{\i0}\N{\i1}It's not easy.{\i0}
+Dialogue: 0,0:05:16.60,0:05:18.27,Default,,0,0,0,,{\i1}I have no problem with that.{\i0}
+Dialogue: 0,0:05:20.81,0:05:22.02,Default,,0,0,0,,{\i1}I'll think about it.{\i0}
+Dialogue: 0,0:05:31.01,0:05:32.55,Default,,0,0,0,,{\i1}Don't you have a day tent?{\i0}
+Dialogue: 0,0:05:36.10,0:05:37.39,Default,,0,0,0,,{\i1}You can share mine.{\i0}
+Dialogue: 0,0:05:39.14,0:05:40.35,Default,,0,0,0,,{\i1}[cawing]{\i0}
+Dialogue: 0,0:05:45.81,0:05:50.27,Default,,0,0,0,,{\i1}Not much... but it'll protect us{\i0}\N{\i1}from the worst of the heat.{\i0}
+Dialogue: 0,0:06:03.26,0:06:05.05,Default,,0,0,0,,{\i1}Always been a fast healer.{\i0}
+Dialogue: 0,0:06:11.68,0:06:12.68,Default,,0,0,0,,{\i1}Uh...{\i0}
+Dialogue: 0,0:06:44.01,0:06:46.30,Default,,0,0,0,,{\i1}[Snow]{\i0}\N{\i1}You should know why Baris is after me.{\i0}
+Dialogue: 0,0:06:46.39,0:06:47.81,Default,,0,0,0,,{\i1}Why he wants my...{\i0}
+Dialogue: 0,0:06:48.43,0:06:50.10,Default,,0,0,0,,{\i1}Testicles, yes.{\i0}
+Dialogue: 0,0:06:50.81,0:06:54.23,Default,,0,0,0,,{\i1}There's something unique{\i0}\N{\i1}about the gonadotropin-releasing hormone{\i0}
+Dialogue: 0,0:06:54.31,0:06:55.48,Default,,0,0,0,,{\i1}your body produces.{\i0}
+Dialogue: 0,0:06:55.97,0:06:57.85,Default,,0,0,0,,{\i1}Your cells are regenerative.{\i0}
+Dialogue: 0,0:06:58.60,0:07:00.89,Default,,0,0,0,,{\i1}And hence, immortal.{\i0}
+Dialogue: 0,0:07:01.43,0:07:03.10,Default,,0,0,0,,{\i1}Your hand will grow back in...{\i0}
+Dialogue: 0,0:07:03.89,0:07:05.06,Default,,0,0,0,,{\i1}a week?{\i0}
+Dialogue: 0,0:07:07.35,0:07:08.39,Default,,0,0,0,,{\i1}[Snow] Maybe less.{\i0}
+Dialogue: 0,0:07:12.31,0:07:14.81,Default,,0,0,0,,{\i1}I work for Earth Central Intelligence.{\i0}
+Dialogue: 0,0:07:15.56,0:07:19.10,Default,,0,0,0,,{\i1}They want the same things as Baris,{\i0}\N{\i1}but I'm no bounty hunter.{\i0}
+Dialogue: 0,0:07:20.26,0:07:23.09,Default,,0,0,0,,{\i1}-They wish you to come willingly.{\i0}\N{\i1}-Why?{\i0}
+Dialogue: 0,0:07:23.18,0:07:25.97,Default,,0,0,0,,{\i1}Because whoever decodes{\i0}\N{\i1}your reproductive system{\i0}
+Dialogue: 0,0:07:26.06,0:07:29.06,Default,,0,0,0,,{\i1}controls, in effect, immortality.{\i0}
+Dialogue: 0,0:07:30.14,0:07:33.56,Default,,0,0,0,,{\i1}This knowledge could destabilize{\i0}\N{\i1}the entire Protectorate.{\i0}
+Dialogue: 0,0:07:33.64,0:07:36.22,Default,,0,0,0,,{\i1}Why not just kill me? Problem solved.{\i0}
+Dialogue: 0,0:07:36.31,0:07:38.85,Default,,0,0,0,,{\i1}Earth Central does not suppress knowledge.{\i0}
+Dialogue: 0,0:07:39.68,0:07:43.64,Default,,0,0,0,,{\i1}Morality's a human construct.{\i0}\N{\i1}I thought AIs didn't give a shit.{\i0}
+Dialogue: 0,0:07:43.72,0:07:46.43,Default,,0,0,0,,{\i1}They were created{\i0}\N{\i1}to protect the greater good.{\i0}
+Dialogue: 0,0:07:48.26,0:07:49.34,Default,,0,0,0,,{\i1}Will you come?{\i0}
+Dialogue: 0,0:07:51.60,0:07:55.02,Default,,0,0,0,,{\i1}Two days should bring us to my home.{\i0}\N{\i1}We should keep moving.{\i0}
+Dialogue: 0,0:08:05.97,0:08:06.80,Default,,0,0,0,,{\i1}Here.{\i0}
+Dialogue: 0,0:08:15.72,0:08:17.26,Default,,0,0,0,,{\i1}[creaking]{\i0}
+Dialogue: 0,0:08:20.06,0:08:22.52,Default,,0,0,0,,{\i1}[Snow]{\i0}\N{\i1}I found this place about 200 years ago.{\i0}
+Dialogue: 0,0:08:23.22,0:08:25.22,Default,,0,0,0,,{\i1}Been improving it ever since.{\i0}
+Dialogue: 0,0:08:38.01,0:08:39.55,Default,,0,0,0,,{\i1}[dramatic music playing]{\i0}
+Dialogue: 0,0:08:43.76,0:08:45.89,Default,,0,0,0,,{\i1}Just how long have you been alive?{\i0}
+Dialogue: 0,0:08:47.18,0:08:48.72,Default,,0,0,0,,{\i1}Make yourself comfortable.{\i0}
+Dialogue: 0,0:08:49.22,0:08:51.51,Default,,0,0,0,,{\i1}You'll find clothes{\i0}\N{\i1}in the back and a shower.{\i0}
+Dialogue: 0,0:08:51.60,0:08:53.14,Default,,0,0,0,,{\i1}There's plenty of water here.{\i0}
+Dialogue: 0,0:09:04.85,0:09:05.85,Default,,0,0,0,,{\i1}[sighs]{\i0}
+Dialogue: 0,0:09:11.56,0:09:12.39,Default,,0,0,0,,{\i1}Mm...{\i0}
+Dialogue: 0,0:09:18.47,0:09:19.72,Default,,0,0,0,,{\i1}Whose dress is this?{\i0}
+Dialogue: 0,0:09:21.76,0:09:22.59,Default,,0,0,0,,{\i1}My wife's.{\i0}
+Dialogue: 0,0:09:25.22,0:09:27.60,Default,,0,0,0,,{\i1}She killed herself 123 years ago.{\i0}
+Dialogue: 0,0:09:29.01,0:09:30.14,Default,,0,0,0,,{\i1}Why?{\i0}
+Dialogue: 0,0:09:32.47,0:09:33.51,Default,,0,0,0,,{\i1}She grew old.{\i0}
+Dialogue: 0,0:09:36.31,0:09:37.27,Default,,0,0,0,,{\i1}I didn't.{\i0}
+Dialogue: 0,0:10:17.22,0:10:19.60,Default,,0,0,0,,{\i1}[alarm ringing]{\i0}
+Dialogue: 0,0:10:20.06,0:10:20.94,Default,,0,0,0,,{\i1}Snow?{\i0}
+Dialogue: 0,0:10:41.56,0:10:42.60,Default,,0,0,0,,{\i1}[guns cocking]{\i0}
+Dialogue: 0,0:10:46.93,0:10:49.47,Default,,0,0,0,,{\i1}Time to get your hands dirty, Baris.{\i0}
+Dialogue: 0,0:10:53.35,0:10:54.52,Default,,0,0,0,,{\i1}Shall we?{\i0}
+Dialogue: 0,0:11:10.81,0:11:13.19,Default,,0,0,0,,{\i1}[Trot over radio]{\i0}\N<span style="style2">Meck? Are you in position?{\i0}
+Dialogue: 0,0:11:14.35,0:11:15.18,Default,,0,0,0,,{\i1}Meck?{\i0}
+Dialogue: 0,0:11:17.47,0:11:19.10,Default,,0,0,0,,{\i1}-Trot{\i0}\N<span style="style2">-Check on her.{\i0}
+Dialogue: 0,0:11:20.43,0:11:22.43,Default,,0,0,0,,{\i1}[ominous music playing]{\i0}
+Dialogue: 0,0:11:26.39,0:11:28.27,Default,,0,0,0,,{\i1}Snow's here. He got Meck.{\i0}
+Dialogue: 0,0:11:33.81,0:11:35.19,Default,,0,0,0,,{\i1}[intense music playing]{\i0}
+Dialogue: 0,0:11:36.26,0:11:37.26,Default,,0,0,0,,{\i1}[crack]{\i0}
+Dialogue: 0,0:11:54.22,0:11:55.85,Default,,0,0,0,,{\i1}-Stop!{\i0}\N{\i1}-[woman grunts]{\i0}
+Dialogue: 0,0:11:57.10,0:11:57.93,Default,,0,0,0,,{\i1}Jharit.{\i0}
+Dialogue: 0,0:11:58.76,0:12:00.05,Default,,0,0,0,,{\i1}Baby.{\i0}
+Dialogue: 0,0:12:06.47,0:12:07.47,Default,,0,0,0,,{\i1}[Trot] {\i0}<span style="style2">What was that?{\i0}
+Dialogue: 0,0:12:08.26,0:12:09.93,Default,,0,0,0,,{\i1}Fucker killed Jharilla.{\i0}
+Dialogue: 0,0:12:10.01,0:12:11.47,Default,,0,0,0,,{\i1}He's coming your way.{\i0}
+Dialogue: 0,0:12:28.39,0:12:29.72,Default,,0,0,0,,{\i1}[intense music playing]{\i0}
+Dialogue: 0,0:12:30.64,0:12:32.56,Default,,0,0,0,,{\i1}[choking]{\i0}
+Dialogue: 0,0:12:42.85,0:12:45.43,Default,,0,0,0,,{\i1}That was my wife you killed, you fucker.{\i0}
+Dialogue: 0,0:12:47.10,0:12:48.43,Default,,0,0,0,,{\i1}After I've snipped your sack,{\i0}
+Dialogue: 0,0:12:48.51,0:12:51.51,Default,,0,0,0,,{\i1}I'm gonna take my time{\i0}\N{\i1}cutting all the rest.{\i0}
+Dialogue: 0,0:13:05.89,0:13:07.06,Default,,0,0,0,,{\i1}[gasps]{\i0}
+Dialogue: 0,0:13:14.47,0:13:16.35,Default,,0,0,0,,{\i1}It makes no sense, Snow.{\i0}
+Dialogue: 0,0:13:17.64,0:13:19.64,Default,,0,0,0,,{\i1}You've been alive for centuries.{\i0}
+Dialogue: 0,0:13:21.06,0:13:27.44,Default,,0,0,0,,{\i1}And yet you choose to live here,{\i0}\N{\i1}on this backwater shithole of a planet.{\i0}
+Dialogue: 0,0:13:28.68,0:13:30.26,Default,,0,0,0,,{\i1}Well, now you'll die here.{\i0}
+Dialogue: 0,0:13:32.51,0:13:33.51,Default,,0,0,0,,{\i1}[groans]{\i0}
+Dialogue: 0,0:13:36.51,0:13:38.72,Default,,0,0,0,,{\i1}[dramatic music playing]{\i0}
+Dialogue: 0,0:13:55.06,0:13:56.06,Default,,0,0,0,,{\i1}[gasping]{\i0}
+Dialogue: 0,0:14:04.89,0:14:05.97,Default,,0,0,0,,{\i1}[inhales sharply]{\i0}
+Dialogue: 0,0:14:11.93,0:14:13.31,Default,,0,0,0,,{\i1}You're synthetic?{\i0}
+Dialogue: 0,0:14:14.64,0:14:15.47,Default,,0,0,0,,{\i1}No.{\i0}
+Dialogue: 0,0:14:22.06,0:14:24.73,Default,,0,0,0,,{\i1}I was in an accident a long time ago.{\i0}
+Dialogue: 0,0:14:25.89,0:14:27.89,Default,,0,0,0,,{\i1}Underneath the synthflesh and ceramal...{\i0}
+Dialogue: 0,0:14:29.01,0:14:32.39,Default,,0,0,0,,{\i1}there is a spinal column, nerve tissue...{\i0}
+Dialogue: 0,0:14:34.10,0:14:35.64,Default,,0,0,0,,{\i1}and a mostly-human brain.{\i0}
+Dialogue: 0,0:14:38.39,0:14:39.22,Default,,0,0,0,,{\i1}Me.{\i0}
+Dialogue: 0,0:14:41.60,0:14:44.23,Default,,0,0,0,,{\i1}I've been alone a long time too.{\i0}
+Dialogue: 0,0:14:55.14,0:14:57.14,Default,,0,0,0,,{\i1}[dramatic music playing]{\i0}
+Dialogue: 0,0:15:21.93,0:15:23.93,Default,,0,0,0,,{\i1}[dramatic music playing]{\i0}
